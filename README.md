@@ -53,7 +53,7 @@ Once matched, both parties are guided through the acquisition process via intuit
 
 bash
 # Clone the repository
-git clone https://github.com/yourusername/buyer-seller-platform-ui.git
+git clone https://github.com/pappubishwas/caprae-demo.git
 
 # Navigate to project folder
 cd buyer-seller-platform-ui
