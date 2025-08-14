@@ -1,4 +1,3 @@
-```markdown
 # Buyer-Seller Acquisition Platform UI
 
 A modern, intuitive digital platform UI designed to connect potential business buyers and sellers, streamlining the acquisition process with an inviting and user-friendly interface.
@@ -38,7 +37,6 @@ Once matched, both parties are guided through the acquisition process via intuit
 
 ## 📂 Project Structure
 
-```
 
 /src
 /components     # Reusable UI components
@@ -47,13 +45,13 @@ Once matched, both parties are guided through the acquisition process via intuit
 /utils          # Helper functions and AI integration logic
 /designs          # UI/UX design files (Figma/Adobe XD exports)
 
-````
+
 
 
 
 ## 📋 Installation
 
-```bash
+bash
 # Clone the repository
 git clone https://github.com/yourusername/buyer-seller-platform-ui.git
 
@@ -65,7 +63,7 @@ npm install
 
 # Start development server
 npm run dev
-````
+
 
 ## 📌 Future Enhancements
 
@@ -76,5 +74,3 @@ npm run dev
 ## 📜 License
 
 This project is licensed under the MIT License.
-
-```
